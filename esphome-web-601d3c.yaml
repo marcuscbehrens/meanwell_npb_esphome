@@ -23,6 +23,8 @@ wifi:
   ssid: !secret wifi_ssid
   password: !secret wifi_password
 
+# copy all of the contents below this line into your own esphome device ----------------
+
 # general design
 # this code simply exposes the meanwell npb 750 and its up to the automation in home assistant to control it correctly and safely
 
